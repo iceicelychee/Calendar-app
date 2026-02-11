@@ -1,0 +1,142 @@
+/* ====== Light Theme (Default) ====== */
+[data-theme="light"] {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8f9fa;
+  --bg-tertiary: #e9ecef;
+  --text-primary: #212529;
+  --text-secondary: #6c757d;
+  --text-muted: #adb5bd;
+  --border-color: #dee2e6;
+  --accent-color: #4A90D9;
+  --accent-hover: #3a7bc8;
+  --accent-light: rgba(74, 144, 217, 0.1);
+  --hover-bg: #f1f3f5;
+  --today-bg: #4A90D9;
+  --today-text: #ffffff;
+  --weekend-text: #e74c3c;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+  --shadow-lg: 0 8px 24px rgba(0,0,0,0.15);
+  --modal-overlay: rgba(0,0,0,0.4);
+  --task-completed: #adb5bd;
+}
+
+/* ====== Dark Theme ====== */
+[data-theme="dark"] {
+  --bg-primary: #1a1a2e;
+  --bg-secondary: #16213e;
+  --bg-tertiary: #0f3460;
+  --text-primary: #e2e8f0;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --border-color: #334155;
+  --accent-color: #6C63FF;
+  --accent-hover: #5a52d5;
+  --accent-light: rgba(108, 99, 255, 0.15);
+  --hover-bg: #1e293b;
+  --today-bg: #6C63FF;
+  --today-text: #ffffff;
+  --weekend-text: #f87171;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.4);
+  --shadow-lg: 0 8px 24px rgba(0,0,0,0.5);
+  --modal-overlay: rgba(0,0,0,0.6);
+  --task-completed: #64748b;
+}
+
+/* ====== Ocean Blue Theme ====== */
+[data-theme="ocean"] {
+  --bg-primary: #e8f4f8;
+  --bg-secondary: #d4eef6;
+  --bg-tertiary: #b8e0ed;
+  --text-primary: #0a3d62;
+  --text-secondary: #3c6382;
+  --text-muted: #82a3b8;
+  --border-color: #a8d5e2;
+  --accent-color: #0077B6;
+  --accent-hover: #005f8a;
+  --accent-light: rgba(0, 119, 182, 0.1);
+  --hover-bg: #cce7f0;
+  --today-bg: #0077B6;
+  --today-text: #ffffff;
+  --weekend-text: #c0392b;
+  --shadow-sm: 0 1px 3px rgba(0,100,150,0.08);
+  --shadow-md: 0 4px 12px rgba(0,100,150,0.12);
+  --shadow-lg: 0 8px 24px rgba(0,100,150,0.18);
+  --modal-overlay: rgba(10,61,98,0.4);
+  --task-completed: #82a3b8;
+}
+
+/* ====== Forest Green Theme ====== */
+[data-theme="forest"] {
+  --bg-primary: #e8f5e9;
+  --bg-secondary: #c8e6c9;
+  --bg-tertiary: #a5d6a7;
+  --text-primary: #1b5e20;
+  --text-secondary: #388e3c;
+  --text-muted: #81c784;
+  --border-color: #a5d6a7;
+  --accent-color: #2E7D32;
+  --accent-hover: #1b5e20;
+  --accent-light: rgba(46, 125, 50, 0.1);
+  --hover-bg: #dcedc8;
+  --today-bg: #2E7D32;
+  --today-text: #ffffff;
+  --weekend-text: #c62828;
+  --shadow-sm: 0 1px 3px rgba(27,94,32,0.08);
+  --shadow-md: 0 4px 12px rgba(27,94,32,0.12);
+  --shadow-lg: 0 8px 24px rgba(27,94,32,0.18);
+  --modal-overlay: rgba(27,94,32,0.35);
+  --task-completed: #81c784;
+}
+
+/* ====== Sunset Theme ====== */
+[data-theme="sunset"] {
+  --bg-primary: #fff3e0;
+  --bg-secondary: #ffe0b2;
+  --bg-tertiary: #ffcc80;
+  --text-primary: #bf360c;
+  --text-secondary: #e65100;
+  --text-muted: #ff9800;
+  --border-color: #ffcc80;
+  --accent-color: #E65100;
+  --accent-hover: #bf360c;
+  --accent-light: rgba(230, 81, 0, 0.1);
+  --hover-bg: #ffe8cc;
+  --today-bg: #E65100;
+  --today-text: #ffffff;
+  --weekend-text: #d32f2f;
+  --shadow-sm: 0 1px 3px rgba(191,54,12,0.08);
+  --shadow-md: 0 4px 12px rgba(191,54,12,0.12);
+  --shadow-lg: 0 8px 24px rgba(191,54,12,0.18);
+  --modal-overlay: rgba(191,54,12,0.35);
+  --task-completed: #ff9800;
+}
+
+/* ====== Lavender Theme ====== */
+[data-theme="lavender"] {
+  --bg-primary: #f3e5f5;
+  --bg-secondary: #e1bee7;
+  --bg-tertiary: #ce93d8;
+  --text-primary: #4a148c;
+  --text-secondary: #6a1b9a;
+  --text-muted: #ab47bc;
+  --border-color: #ce93d8;
+  --accent-color: #7B1FA2;
+  --accent-hover: #6a1b9a;
+  --accent-light: rgba(123, 31, 162, 0.1);
+  --hover-bg: #ead6ee;
+  --today-bg: #7B1FA2;
+  --today-text: #ffffff;
+  --weekend-text: #c62828;
+  --shadow-sm: 0 1px 3px rgba(74,20,140,0.08);
+  --shadow-md: 0 4px 12px rgba(74,20,140,0.12);
+  --shadow-lg: 0 8px 24px rgba(74,20,140,0.18);
+  --modal-overlay: rgba(74,20,140,0.35);
+  --task-completed: #ab47bc;
+}
+
+/* ====== Global Transitions ====== */
+* {
+  transition: background-color 0.25s ease, color 0.15s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
